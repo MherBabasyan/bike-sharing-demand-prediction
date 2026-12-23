@@ -1,0 +1,6 @@
+Model,RMSE,MAE,R2
+Histogram boosting,65.411,41.367,0.895
+Random forest,72.011,46.670,0.872
+Gradient boosting,72.389,45.958,0.871
+Linear regression,169.218,128.748,0.295
+Training mean,204.428,156.868,-0.028
